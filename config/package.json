@@ -1,0 +1,16 @@
+{
+  "build": "5kee-b33c77",
+  "stack": [
+    "typescript",
+    "csharp",
+    "javascript",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 591,
+  "rev": "tyac-2962"
+}

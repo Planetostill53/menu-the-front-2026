@@ -1,0 +1,8 @@
+# 5kee-b33c77
+*.class
+Thumbs.db
+*.tsbuildinfo
+node_modules/
+obj/
+*.log
+# ptse-bd12
